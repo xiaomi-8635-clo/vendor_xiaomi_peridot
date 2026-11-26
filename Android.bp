@@ -15,6 +15,7 @@ soong_namespace {
         "vendor/qcom/common/system/perf",
         "vendor/qcom/common/vendor/adreno-u",
         "vendor/qcom/common/vendor/perf",
+        "vendor/qcom/common/vendor/qspm-6.1",
     ],
 }
 
