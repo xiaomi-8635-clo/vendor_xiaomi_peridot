@@ -1299,7 +1299,6 @@ PRODUCT_PACKAGES += \
     libvideodiedobserver_vendor \
     libvideotxr \
     libvideoutils \
-    libvmmem \
     libvppclient \
     libvppcommon \
     libvpphcp \
