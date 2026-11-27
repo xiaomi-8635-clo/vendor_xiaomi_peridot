@@ -993,6 +993,7 @@ PRODUCT_PACKAGES += \
     libadsprpc \
     libagm \
     libagmmixer \
+    libaodoptfeature \
     libar-acdb \
     libar-gpr \
     libar-gsl \
@@ -1010,6 +1011,7 @@ PRODUCT_PACKAGES += \
     libbtnv \
     libcacertclient \
     libcameraopt \
+    libcamerapoweroptfeature \
     libcapiv2svacnnvendor \
     libcapiv2svarnnvendor \
     libcapiv2udk7vendor \
@@ -1063,6 +1065,7 @@ PRODUCT_PACKAGES += \
     libfastcrc \
     libfastcvdsp_stub \
     libfastcvopt \
+    libgamepoweroptfeature \
     libgdtap \
     libgnsspps \
     libgpt \
@@ -1156,6 +1159,7 @@ PRODUCT_PACKAGES += \
     libnspsession \
     libnsptransaction \
     liboemcrypto \
+    liboffscreenpoweroptfeature \
     libopencl_loader \
     libops \
     libos \
@@ -1164,6 +1168,7 @@ PRODUCT_PACKAGES += \
     libpdmapper \
     libpdnotifier \
     libperipheral_client \
+    libpsmoptfeature \
     libqc2audio_base \
     libqc2audio_basecodec \
     libqc2audio_core \
@@ -1233,6 +1238,7 @@ PRODUCT_PACKAGES += \
     libqshcamera \
     libqsocket \
     libqspm-mem-utils-vendor \
+    libqti-jankrescue \
     libqti-qesdk-secure \
     libqtigefar \
     libqtikeymaster4 \
@@ -1298,6 +1304,7 @@ PRODUCT_PACKAGES += \
     libultrahdr_prebuilt \
     libultrasound_notify \
     libvideodiedobserver_vendor \
+    libvideooptfeature \
     libvideotxr \
     libvideoutils \
     libvppclient \
